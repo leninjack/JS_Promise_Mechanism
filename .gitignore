@@ -1,0 +1,9 @@
+# IDE settings (PhpStorm)
+.idea/
+
+# Composer dependencies (these are huge and shouldn't be on GitHub)
+/vendor/
+
+# OS generated files
+Thumbs.db
+.DS_Store

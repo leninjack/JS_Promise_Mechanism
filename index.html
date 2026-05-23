@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Currency Converter</title>
+    <style>
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 450px;
+        }
+        h2 { text-align: center; color: #333; margin-bottom: 25px; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        label { display: block; margin-top: 15px; font-weight: 600; color: #555; font-size: 14px; }
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #ccd0d5;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+        button {
+            width: 100%;
+            padding: 14px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            margin-top: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        button:hover { background-color: #0056b3; }
+
+
+        #result {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            display: none; /* Hidden until transaction */
+            line-height: 1.6;
+        }
+        hr { border: 0; border-top: 1px solid #c3e6cb; margin: 10px 0; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Money Conversion</h2>
+
+    <label>Client Name</label>
+    <input type="text" id="client" placeholder="e.g. Omar">
+
+    <label>Email Address</label>
+    <input type="email" id="email" placeholder="omar@gmail.com">
+
+    <label>Country</label>
+    <select id="country">
+        <option value="">-- Select Country --</option>
+    </select>
+
+    <label>City</label>
+    <select id="city">
+        <option value="">-- Select City --</option>
+    </select>
+
+    <label>Amount (to convert)</label>
+    <input type="number" id="amount" placeholder="100">
+
+    <label>Convert To</label>
+    <select id="currency">
+        <option value="USD">US Dollar ($)</option>
+        <option value="EUR">Euro (€)</option>
+        <option value="MAD">Moroccan Dirham (DH)</option>
+    </select>
+
+    <button id="btnTransaction">Execute Transaction</button>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
